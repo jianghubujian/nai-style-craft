@@ -1,0 +1,17 @@
+# 构建产物
+*.zip
+*.rar
+node_modules/
+__pycache__/
+*.pyc
+
+# 个人试绘产出
+trial*/
+output/
+*.png
+*.jpg
+
+# 系统
+.DS_Store
+Thumbs.db
+*.log
