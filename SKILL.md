@@ -220,3 +220,5 @@ masterpiece, best_quality, very_aesthetic, absurdres, ultra_detailed, high_compl
 - `references/05-multidim-style-reverse.md` — 16 维风格反推 v2（三尺度观察 → 取证 → 锚定 → 构建 → 三轮闭环 → Style DNA 卡片）
 - `references/06-light-and-fusion.md` — 光影专题：D9 的 8 组件取证 × 三层融合（环境光/主光/受光）+ 四步对照 + 6 套配方
 - `references/07-community-pack-4096.md` — nai5_community_pack 4096 条实测：骨架顺序、权重数值、光影六组搭配、构图词表、行内负权重、负向骨架、参数
+- `references/08-raven-composition.md` — 渡鸦构图鉴 7887 条：视角构图 / 物体互动 / 色彩光影 / 姿势 / 手势 / 多人互动，附「构图串」拼法
+- `references/09-composition-style-templates.md` — 构图风格 64 条场景模板（凉夏之夜）：景别 1.2–1.3 / 光 1.5 / 背景 1.2–1.4 的权重分档 + 8 类场景范例 + 模板公式
