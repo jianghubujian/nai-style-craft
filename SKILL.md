@@ -222,3 +222,4 @@ masterpiece, best_quality, very_aesthetic, absurdres, ultra_detailed, high_compl
 - `references/07-community-pack-4096.md` — nai5_community_pack 4096 条实测：骨架顺序、权重数值、光影六组搭配、构图词表、行内负权重、负向骨架、参数
 - `references/08-raven-composition.md` — 渡鸦构图鉴 7887 条：视角构图 / 物体互动 / 色彩光影 / 姿势 / 手势 / 多人互动，附「构图串」拼法
 - `references/09-composition-style-templates.md` — 构图风格 64 条场景模板（凉夏之夜）：景别 1.2–1.3 / 光 1.5 / 背景 1.2–1.4 的权重分档 + 8 类场景范例 + 模板公式
+- `references/10-jiegou-yuandian.md` — 解构原典 274 条（NAI3 时代法术总集）：分卷语法演化、3 条构图经验、6 条可复用成品片段、旧写法避坑
