@@ -1,16 +1,22 @@
 # nai-style-craft · NAI 画风串工坊
 
-给 NovelAI V5 用的画风串实战技能：**从参考图做 16 维取证 → 锚定画师串 → 分层写光影 → 三轮残差闭环 → 定稿入库**。
+给 NovelAI V5 用的画风串实战技能：**四层速查（画法/光影/质感/质量）→ 锚定画师串 → 分层写光影 → 试绘对照 → 定稿入库**。
 
-一个 skill 目录，`SKILL.md` 是主体，`references/` 里是七篇细节。丢进 DSH / Claude Code 之类的 agent 技能目录即可被识别。
+一个 skill 目录，`SKILL.md` 是主体，`references/` 里是十二篇细节（01–12）。丢进 DSH / Claude Code 之类的 agent 技能目录即可被识别。
 
 ## 这是什么
 
-拿到一张喜欢的图，普通做法是「照着写几个 tag 试试」。这套流程把画风拆成 **14 个风格维 + 2 个元维**，用三个观察尺度取证、打分，再用对照实验把它定下来。
+拿到一张喜欢的图，普通做法是「照着写几个 tag 试试」。这套流程把画风拆成 **画法 / 光影 / 质感 / 质量四层**，快照走四层，高精度复刻时再展开成 16 维取证（`references/05`），用对照实验把它定下来。
 
 核心约定：**画风串只写画风**。人物、服装、姿势、场景、镜头全部剃掉，另写在正文/角色栏里——这样一串能换任何主体复现。
 
-## 方法（v2）
+## 方法
+
+### 快速档（日常）
+
+按四层拆：画法层（线条粗细/软硬、上色、笔触）→ 光影层（光源方向、光比、色温、光斑）→ 质感层（皮肤哑光/油亮、头发透光、布料）→ 质量层（精细度、年份）。先出 1 条主方案 + 2–3 个替换方向，固定种子单一变量。
+
+### 高精度档（参考 `references/05-multidim-style-reverse.md`）
 
 **三尺度观察**：缩略 5% / 眯眼看明暗骨架 → 100% 裁切看线稿、阴影、材质 → 300–400% 像素看线宽、线色、笔触、颗粒
 
@@ -40,6 +46,8 @@ cp -r nai-style-craft <项目>/skills/           # 项目级
 
 确认 `~/.dsh/skills/nai-style-craft/SKILL.md` 存在即可。
 
+**配套技能**：`nai-codex`（`https://github.com/jianghubujian/nai-codex`）——法典库、词表、语料与 `query.mjs` 检索命令。画风工坊管方法，`nai-codex` 管事实；两个一起装效果最好。
+
 ## 怎么用
 
 把参考图丢给助手，说 `/试绘`；或者直接问：
@@ -52,7 +60,7 @@ cp -r nai-style-craft <项目>/skills/           # 项目级
 
 | 文件 | 内容 |
 |---|---|
-| `SKILL.md` | 主流程：16 维→v1 四层速查、画风串写法、防噪声铁律、光影配方、构图骨架、v2 三轮闭环、自检清单 |
+| `SKILL.md` | 主流程：四层速查（+可选 6 门槛）、画风串写法、负权重与 UC 区分、防噪声铁律、光影配方、构图骨架、试绘流程（轻量 + 深度闭环）、自检清单、配套技能接法 |
 | `references/01-string-construction.md` | 画风串构造详解 + 常见跑偏与修法 |
 | `references/02-trial-workflow.md` | `/试绘` 十版对照完整记录（= v2 的 Stage 1） |
 | `references/03-lighting-and-lora.md` | 五套光影配方 + 从 LoRA 提炼光影 |
@@ -60,6 +68,24 @@ cp -r nai-style-craft <项目>/skills/           # 项目级
 | `references/05-multidim-style-reverse.md` | 16 维风格反推 v2：三尺度观察 → 取证 → 锚定 → 构建 → 三轮闭环 → Style DNA 卡片 |
 | `references/06-light-and-fusion.md` | 光影专题：D9 的 8 组件取证 × 三层融合（环境光/主光/受光）+ 四步对照 + 6 套配方 |
 | `references/07-community-pack-4096.md` | nai5_community_pack 4096 条实测：区块顺序、权重数值、光影六组搭配、构图词表、行内负权重、负向骨架、参数 |
+| `references/08-raven-composition.md` | 渡鸦构图鉴 7887 条：视角构图 / 物体互动 / 色彩光影 / 姿势 / 手势 / 多人互动，附「构图串」拼法 |
+| `references/09-composition-style-templates.md` | 构图风格 64 条场景模板（凉夏之夜）：景别 1.2–1.3 / 光 1.5 / 背景 1.2–1.4 的权重分档 + 8 类场景范例 + 模板公式 |
+| `references/10-jiegou-yuandian.md` | 解构原典 274 条（NAI3 时代法术总集）：分卷语法演化、3 条构图经验、6 条可复用成品片段、旧写法避坑 |
+| `references/11-style-groups-1659.md` | 画风组词典 1659 条复合画师串（W.O.F / NAI5F / 混合画师串 / 浅熠）：四套组串模板、权重分布、用途分组、裸名权重可用的证据 |
+| `references/12-chibi-sticker-pack.md` | 表情包 / Q 版画风串速查：法典「表情包/搞怪」25 条 + W.O.F 的画师名核对 + 拼法 |
+
+## 配套技能 `nai-codex`
+
+事实、词表与语料都在 `nai-codex` 里（画师词典 14685 / 40 子风格 / 1564 实测串 / 所长 N5 法典 433 条 / 社区 4096 条 / 渡鸦 7887 条 / 衡鲍手册 / 课件），带 `query.mjs` 检索：
+
+```bash
+node <nai-codex>/scripts/query.mjs stylegroup 冷灰半厚涂   # 某子风格的实测画师池
+node <nai-codex>/scripts/query.mjs style freng             # 画师归属与实测权重
+node <nai-codex>/scripts/query.mjs tag dutch_angle         # 构图/光影/姿势/表情 tag
+node <nai-codex>/scripts/query.mjs codex 画风               # 法典完整提示词
+node <nai-codex>/scripts/query.mjs pack 多人互动            # 社区图包完整提示词
+node <nai-codex>/scripts/check-string.mjs "<串>"           # 查名体检（14708 个 n5 名字）
+```
 
 ## 几条必记
 
