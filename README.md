@@ -2,7 +2,50 @@
 
 给 NovelAI V5 用的画风串实战技能：**四层速查（画法/光影/质感/质量）→ 写成品画师串 → 分层写光影 → /试绘 十组抽卡 → 定稿入库**。
 
-一个 skill 目录，`SKILL.md` 是主体，`references/` 里是十二篇细节（01–12）。丢进 DSH / Claude Code 之类的 agent 技能目录即可被识别。
+**一个文件夹装齐全部东西**：`SKILL.md`（方法 + 流程）、`references/`（十二篇细节文档）、`codex/`（内置法典库：画师词典、实测画师串、社区提示词、构图鉴 + 查询脚本）、以及 `install.ps1` / `install.sh`（一键安装）。不需要再单独下载 `nai-codex`。
+
+## 安装（一步）
+
+把整个 `nai-style-craft` 文件夹拿到手（下载 zip 或 `git clone`），然后：
+
+**Windows**：双击 `install.cmd`，或：
+
+```powershell
+.\install.ps1
+```
+
+**macOS / Linux / Git Bash**：
+
+```bash
+./install.sh
+```
+
+两者默认装到 `~/.dsh/skills/nai-style-craft/`（DSH / 类 Claude Code 的技能目录），装完会自检 `SKILL.md`、`codex/` 和查询脚本是否齐、打好文件数。要装到别的目录：`install.ps1 -Dest <目录>` / `./install.sh <目录>`。
+
+**不想用脚本**也很简单——整个文件夹复制过去就行：
+
+```text
+~/.dsh/skills/
+  └─ nai-style-craft/
+       ├─ SKILL.md          ← 主入口
+       ├─ references/       ← 12 篇细读文档
+       ├─ codex/            ← 法典库（数据 + query.mjs）
+       └─ install.ps1 / install.sh
+```
+
+确认 `~/.dsh/skills/nai-style-craft/SKILL.md` 存在，重开一个会话即可。
+
+> 以前装过独立的 `nai-codex`？它已经被内置进 `codex/`，旧的可以删：`install.ps1 -CleanOldCodex` 或 `CLEAN_OLD_CODEX=1 ./install.sh`。
+
+## 装完验证
+
+```bash
+cd ~/.dsh/skills/nai-style-craft
+node codex/scripts/query.mjs style freng          # 画师子风格 + 实测权重
+node codex/scripts/check-string.mjs "1.15::artist:ningen mame::, -3::artist collaboration::"
+```
+
+`codex/scripts/` 按自身位置找 `codex/data/`，整个文件夹搬到哪都能跑。
 
 ## 这是什么
 
@@ -36,18 +79,6 @@
 
 **可算的总分**：单维 0–3 分，硬门槛维权重 1.5、其余 1.0，总相似度 = Σ(w×s) / Σ(w×3)。
 
-## 安装
-
-```text
-# 任选其一
-cp -r nai-style-craft ~/.dsh/skills/          # DSH / 类 Claude Code 环境
-cp -r nai-style-craft <项目>/skills/           # 项目级
-```
-
-确认 `~/.dsh/skills/nai-style-craft/SKILL.md` 存在即可。
-
-**配套技能**：`nai-codex`（`https://github.com/jianghubujian/nai-codex`）——法典库、词表、语料与 `query.mjs` 检索命令。画风工坊管方法，`nai-codex` 管事实；两个一起装效果最好。
-
 ## 怎么用
 
 把参考图丢给助手，说 `/试绘`；或者直接问：
@@ -60,7 +91,7 @@ cp -r nai-style-craft <项目>/skills/           # 项目级
 
 | 文件 | 内容 |
 |---|---|
-| `SKILL.md` | 主流程：四层速查（+可选 6 门槛）、画风串写法、负权重与 UC 区分、防噪声铁律、光影配方、构图骨架、/试绘 十组成品画师串抽卡（+可选精修闭环）、自检清单、配套技能接法 |
+| `SKILL.md` | 主流程：四层速查（+可选 6 门槛）、画风串写法、负权重与 UC 区分、防噪声铁律、光影配方、构图骨架、/试绘 十组成品画师串抽卡（+可选精修闭环）、自检清单、内置法典库接法 |
 | `references/01-string-construction.md` | 画风串构造详解 + 常见跑偏与修法 |
 | `references/02-trial-workflow.md` | `/试绘` 十组成品画师串抽卡流程 + 实测记录（= v2 的 Stage 1） |
 | `references/03-lighting-and-lora.md` | 五套光影配方 + 从 LoRA 提炼光影 |
@@ -73,19 +104,29 @@ cp -r nai-style-craft <项目>/skills/           # 项目级
 | `references/10-jiegou-yuandian.md` | 解构原典 274 条（NAI3 时代法术总集）：分卷语法演化、3 条构图经验、6 条可复用成品片段、旧写法避坑 |
 | `references/11-style-groups-1659.md` | 画风组词典 1659 条复合画师串（W.O.F / NAI5F / 混合画师串 / 浅熠）：四套组串模板、权重分布、用途分组、裸名权重可用的证据 |
 | `references/12-chibi-sticker-pack.md` | 表情包 / Q 版画风串速查：法典「表情包/搞怪」25 条 + W.O.F 的画师名核对 + 拼法 |
+| `codex/CODEX.md` | 内置法典库入口：检索命令 + 核心规律 + 与画风工坊接法 |
+| `codex/README.md` | 法典库说明与数据口径 |
+| `codex/data/` | 10 个语料库 JSON（约 15 MB）：画师词典 / 子风格 / 实测串 / 所长法典 / 社区包 / 构图鉴 / 画风组 / 解构原典 |
+| `codex/scripts/query.mjs` | 检索脚本：style / stylegroup / tag / codex / pack / strings / groups |
+| `codex/scripts/check-string.mjs` + `artist_names_n5.txt` | 查名体检（14708 个 n5 名字） |
+| `codex/references/` | 四篇长文：子风格词典 / 衡鲍手册 / 课件词表 / 渡鸦构图鉴 |
+| `install.ps1` / `install.cmd` | Windows 一键安装 |
+| `install.sh` | macOS / Linux / Git Bash 一键安装 |
 
-## 配套技能 `nai-codex`
+## 内置法典库 `codex/`
 
-事实、词表与语料都在 `nai-codex` 里（画师词典 14685 / 40 子风格 / 1564 实测串 / 所长 N5 法典 433 条 / 社区 4096 条 / 渡鸦 7887 条 / 衡鲍手册 / 课件），带 `query.mjs` 检索：
+事实、词表与语料都在 `codex/` 里（画师词典 14685 / 40 子风格 / 1564 实测串 / 所长 N5 法典 433 条 / 社区 4096 条 / 渡鸦 7887 条 / 衡鲍手册 / 课件），带 `query.mjs` 检索——**装这一个文件夹就全有了**：
 
 ```bash
-node <nai-codex>/scripts/query.mjs stylegroup 冷灰半厚涂   # 某子风格的实测画师池
-node <nai-codex>/scripts/query.mjs style freng             # 画师归属与实测权重
-node <nai-codex>/scripts/query.mjs tag dutch_angle         # 构图/光影/姿势/表情 tag
-node <nai-codex>/scripts/query.mjs codex 画风               # 法典完整提示词
-node <nai-codex>/scripts/query.mjs pack 多人互动            # 社区图包完整提示词
-node <nai-codex>/scripts/check-string.mjs "<串>"           # 查名体检（14708 个 n5 名字）
+node codex/scripts/query.mjs stylegroup 冷灰半厚涂   # 某子风格的实测画师池
+node codex/scripts/query.mjs style freng             # 画师归属与实测权重
+node codex/scripts/query.mjs tag dutch_angle         # 构图/光影/姿势/表情 tag
+node codex/scripts/query.mjs codex 画风               # 法典完整提示词
+node codex/scripts/query.mjs pack 多人互动            # 社区图包完整提示词
+node codex/scripts/check-string.mjs "<串>"           # 查名体检（14708 个 n5 名字）
 ```
+
+以上命令在技能根目录（`~/.dsh/skills/nai-style-craft/`）下执行。原 `nai-codex` 仓库：<https://github.com/jianghubujian/nai-codex>（已被内置，无需单独安装）。
 
 ## 几条必记
 

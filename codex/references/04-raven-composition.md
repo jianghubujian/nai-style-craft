@@ -1,0 +1,1197 @@
+# 渡鸦构图鉴 · 词表（7887 条中挑出构图/互动/光色/姿势/手势/表情 1107 条）
+
+> 数据：`data/raven_curated.json`（全量 7887 条精简版在 `data/raven_composition.json`）。
+> 每条格式：`tag`｜中文名/说明。用 `node scripts/query.mjs tag <关键词>` 检索更方便。
+
+## 视角构图（86 条）
+### 镜头视角
+- `dutch_angle` — 荷兰角/倾斜构图
+- `from_above` — 俯视/俯拍
+- `from_behind` — 背面视角
+- `from_below` — 仰视/仰拍
+- `from_side` — 侧面视角
+- `straight-on` — 正面直拍
+- `sideways` — 横躺构图
+- `upside-down` — 颠倒/倒立
+- `profile` — 侧脸
+- `group_profile` — 多人侧脸
+- `pov` — 第一人称视角
+- `female_pov` — 女性视角
+- `pov_hands` — 第一人称双手
+- `pov_legs` — 第一人称腿部
+- `pov_crotch` — 第一人称胯下
+- `pov_breasts` — 第一人称胸口
+- `pov_shadow` — 第一人称影子
+- `dressed_shadow_(meme)` — 穿衣影子梗
+- `eyewear_view` — 眼镜视角
+- `pov_peephole` — 猫眼/小孔视角
+- `pov_across_bed` — 隔床视角
+- `pov_across_table` — 隔桌视角
+- `pov_dating` — 约会视角
+- `pov_doorway` — 门口视角
+- `view_between_legs` — 腿间视角
+- `viewer_on_leash` — 牵绳视角
+- `partially_underwater_shot` — 半水下镜头
+- `mirror_selfie` — 对镜自拍
+- `from_inside` — 从内往外拍
+- `from_outside` — 从外往内拍
+- `looking_inside` — 望向里面
+- `looking_outside` — 望向外面
+### 画面大小
+- `portrait` — 肖像构图
+- `upper_body` — 上半身
+- `cowboy_shot` — 牛仔镜头
+- `feet_out_of_frame` — 脚部出画
+- `full_body` — 全身构图
+- `wide_shot` — 全景宽镜头
+- `very_wide_shot` — 极远景
+- `lower_body` — 下半身
+- `head_out_of_frame` — 头部出画
+- `eyes_out_of_frame` — 眼部出画
+- `foot_out_of_frame` — 单脚出画
+- `knees_out_of_frame` — 膝盖出画
+- `close-up` — 特写
+- `cropped_legs` — 腿部裁切
+- `cropped_torso` — 躯干裁切
+- `cropped_arms` — 手臂裁切
+- `cropped_shoulders` — 肩部裁切
+- `cropped_head` — 头部裁切
+- `cut-in` — 插入特写
+- `split_crop` — 分割裁切
+### 透视深度
+- `perspective` — 透视
+- `foreshortening` — 透视缩短
+- `fisheye` — 鱼眼镜头
+- `vanishing_point` — 消失点
+- `forced_perspective` — 强制透视
+- `atmospheric_perspective` — 空气透视
+- `variations` — 多版本展示
+- `depth_of_field` — 景深
+- `bokeh` — 焦外光斑
+- `blurry_foreground` — 前景虚化
+- `blurry_background` — 背景虚化
+### 布局风格
+- `lineup` — 列队排列
+- `column_lineup` — 竖列排列
+- `circle_formation` — 围成圆圈
+- `side-by-side` — 并排站立
+- `opposing_sides` — 对立两侧
+- `symmetry` — 对称构图
+- `rotational_symmetry` — 旋转对称
+- `polar_opposites` — 极端对比
+- `negative_space` — 留白构图
+- `split_screen` — 分屏画面
+- `split_theme` — 主题分割
+- `before_and_after` — 前后对比
+- `comparison` — 对比展示
+- `age_comparison` — 年龄对比
+- `size_comparison` — 体型对比
+- `height_chart` — 身高图
+- `reference_sheet` — 参考设定图
+- `bust_chart` — 胸像参考图
+- `multiple_views` — 多视图
+- `group_picture` — 集体合影
+- `everyone` — 全员登场
+- `absolutely_everyone` — 全员大集合
+- `tachi-e` — 立绘
+
+## 色彩光影（123 条）
+### 单色主题
+- `pink_theme` — 粉色主题
+- `red_theme` — 红色主题
+- `orange_theme` — 橙色主题
+- `brown_theme` — 棕色主题
+- `yellow_theme` — 黄色主题
+- `green_theme` — 绿色主题
+- `aqua_theme` — 水青色主题
+- `blue_theme` — 蓝色主题
+- `purple_theme` — 紫色主题
+- `black_theme` — 黑色主题
+- `grey_theme` — 灰色主题
+- `white_theme` — 白色主题
+### 黑白与局部上色
+- `monochrome` — 单色画
+- `greyscale` — 灰度 / 黑白灰
+- `lineart` — 线稿
+- `partially_colored` — 局部上色
+- `greyscale_with_colored_background` — 彩色背景灰度主体
+- `monochrome_background` — 单色背景
+- `spot_color` — 强调色 / 点色
+- `multiple_monochrome` — 多重单色
+- `limited_palette` — 限定色板
+### 整体色调与配色
+- `dark` — 暗色调
+- `muted_colors` — 低饱和柔和色
+- `pale_colors` — 淡色调
+- `sepia` — 棕褐色调
+- `pastel_colors` — 粉彩色
+- `high_contrast` — 高对比
+- `saturated` — 高饱和
+- `colorful` — 多彩
+- `neon_palette` — 霓虹配色
+- `saturated_background` — 高饱和背景
+- `split_theme` — 分割配色
+- `imageboard_colors` — 图站配色
+- `hue_shifting` — 色相偏移
+- `multiple_theme_colors` — 多主题色
+### 配色关系与颜色规则
+- `cool_colors` — 冷色调
+- `warm_colors` — 暖色调
+- `analogous_colors` — 类似色配色
+- `complementary_colors` — 互补色配色
+- `color_guide` — 色板 / 配色条
+- `color_drain` — 色彩流失
+- `color_connection` — 同色关联
+- `color_coordination` — 色彩呼应
+- `color-coded` — 颜色编码
+- `palette_swap` — 调色盘替换
+- `color_switch` — 配色互换
+- `rainbow_order` — 彩虹顺序
+### 滤镜与色彩后期
+- `gradient_filter` — 渐变滤镜
+- `inverted_colors` — 反相色
+- `vignetting` — 暗角
+- `double_exposure` — 双重曝光
+- `overexposure` — 过曝
+- `chromatic_aberration` — 色差 / 彩边
+- `heavy_chromatic_aberration` — 强烈色差
+- `iridescent` — 虹彩
+### 上色与绘画技法
+- `colored_lineart` — 彩色线稿
+- `color_trace` — 彩线勾边
+- `flat_color` — 平涂
+- `blending` — 渐混 / 柔和混色
+- `anime_coloring` — 动画式上色
+- `watercolor_effect` — 水彩效果
+- `ligne_claire` — 清线风格
+### 光照方向
+- `backlighting` — 逆光
+- `overlighting` — 顶光
+- `sidelighting` — 侧光
+- `underlighting` — 底光
+### 光线形态与光学效果
+- `bloom` — 泛光
+- `spotlight` — 聚光灯
+- `light_rays` — 光束 / 光线
+- `sunbeam` — 阳光束
+- `dim_lighting` — 昏暗照明
+- `moonlight` — 月光
+- `sunlight` — 阳光
+- `crack_of_light` — 缝隙光
+- `dappled_sunlight` — 斑驳阳光
+- `caustics` — 焦散光纹
+- `refraction` — 折射
+- `chiaroscuro` — 明暗对照
+- `muzzle_flash` — 枪口火光
+- `subsurface_scattering` — 次表面散射
+- `ultraviolet_light` — 紫外线光
+### 时段光线
+- `morning` — 早晨光线
+- `dawn` — 黎明
+- `twilight` — 暮光 / 曙暮光
+- `sunrise` — 日出
+- `day` — 白天
+- `evening` — 傍晚
+- `sunset` — 日落
+- `dusk` — 黄昏
+- `night` — 夜晚
+### 自然光源
+- `sun` — 太阳
+- `moon` — 月亮
+- `fire` — 火焰
+- `embers` — 余烬 / 火星
+- `lightning` — 闪电
+- `aurora` — 极光
+- `star_(sky)` — 星星
+- `starry_sky` — 星空
+### 人工光源
+- `stage_lights` — 舞台灯
+- `ceiling_light` — 顶灯
+- `chandelier` — 吊灯 / 枝形吊灯
+- `lamppost` — 路灯柱
+- `candlelight` — 烛光
+- `glowstick` — 荧光棒
+- `torch` — 火把
+- `flashlight` — 手电筒
+- `lantern` — 灯笼 / 提灯
+- `wooden_lantern` — 木制灯笼
+- `lamp` — 灯
+- `wall_lamp` — 壁灯
+- `desk_lamp` — 台灯
+- `oil_lamp` — 油灯
+- `floor_lamp` — 落地灯
+- `floodlights` — 泛光灯
+- `glowing_headgear` — 发光头饰
+### 阴影与暗部
+- `shade` — 阴凉 / 遮光
+- `tree_shade` — 树荫
+- `shadow` — 阴影
+- `colored_shadow` — 彩色阴影
+- `window_shadow` — 窗影
+- `darkness` — 黑暗
+- `silhouette` — 剪影
+- `see-through_silhouette` — 透视剪影
+
+## 姿势-基础姿势（55 条）
+### 基础体位
+- `standing` — 站立
+- `sitting` — 坐姿
+- `kneeling` — 跪姿
+- `on_one_knee` — 单膝跪地
+- `lying` — 躺卧
+- `on_back` — 仰躺
+- `on_side` — 侧躺
+- `on_stomach` — 俯卧
+- `squatting` — 蹲姿
+- `reclining` — 斜躺 / 倚躺
+- `balancing` — 保持平衡
+- `standing_on_one_leg` — 单腿站立
+- `legs_apart` — 分腿站姿
+### 坐姿/蜷缩
+- `seiza` — 正座
+- `wariza` — 鸭子坐 / W坐
+- `yokozuwari` — 横座
+- `indian_style` — 盘腿坐 / 胡坐
+- `lotus_position` — 莲花坐
+- `butterfly_sitting` — 蝴蝶坐
+- `figure_four_sitting` — 4字坐姿
+- `hugging_own_legs` — 抱膝坐
+- `fetal_position` — 胎儿姿势
+- `crossed_legs` — 交叉双腿
+### 全身姿态/支撑
+- `all_fours` — 四肢着地
+- `top-down_bottom-up` — 上身趴低臀部抬高
+- `prostration` — 伏地 / 跪伏
+- `chest_stand` — 胸部支撑倒立
+- `cowering` — 畏缩蜷缩
+- `crucifixion` — 十字受刑姿势
+- `faceplant` — 脸着地
+- `fighting_stance` — 战斗架势
+- `battoujutsu_stance` — 拔刀术架势
+- `stretching` — 伸展身体
+- `superhero_landing` — 超级英雄落地
+- `upside-down` — 倒置姿态
+- `handstand` — 手倒立
+- `yoga` — 瑜伽姿势
+- `arm_support` — 手臂支撑身体
+- `head_rest` — 托头 / 枕头姿势
+- `contrapposto` — 对立式站姿
+- `posing` — 摆姿势
+### 头部姿态
+- `head_down` — 低头
+- `head_tilt` — 歪头
+- `head_back` — 仰头
+- `turning_head` — 转头
+### 躯干/倾斜
+- `arched_back` — 弓背 / 腰向前挺
+- `bent_back` — 背部后弯
+- `bent_over` — 弯腰
+- `leaning` — 倾身
+- `leaning_back` — 身体后倾
+- `leaning_forward` — 身体前倾
+- `leaning_to_the_side` — 身体侧倾
+- `slouching` — 懒散驼背
+- `sway_back` — 挺胯后仰
+- `twisted_torso` — 扭转躯干
+
+## 手臂姿势（78 条）
+### 手臂整体位置
+- `arm_up` — 单臂举起
+- `arms_up` — 双臂高举
+- `hand_up` — 单手举起
+- `hands_up` — 双手举起
+- `arm_at_side` — 单臂垂在身侧
+- `arms_at_sides` — 双臂垂在身侧
+- `arm_behind_head` — 单臂置于脑后
+- `arms_behind_head` — 双臂置于脑后
+- `arm_behind_back` — 单臂背后
+- `arms_behind_back` — 双臂背后
+- `crossed_arms` — 双臂交叉
+- `outstretched_arm` — 单臂伸出
+- `outstretched_arms` — 双臂伸出
+- `spread_arms` — 张开双臂
+- `arms_across_body` — 双臂横过身体
+- `arm_across_waist` — 手臂横过腰部
+- `arm_under_breasts` — 单臂托在胸下
+- `arms_under_breasts` — 双臂托在胸下
+### 头脸/头发位置
+- `hand_to_head` — 手靠近头部
+- `hand_in_own_hair` — 单手插入头发
+- `hands_in_own_hair` — 双手插入头发
+- `hand_on_own_head` — 单手放头上
+- `hands_on_own_head` — 双手放头上
+- `hand_on_own_face` — 单手摸脸
+- `hands_on_own_face` — 双手捧脸
+- `hand_on_own_cheek` — 单手托腮
+- `hands_on_own_cheeks` — 双手捧脸颊
+- `hand_on_own_chin` — 单手托下巴
+- `hands_on_own_chin` — 双手托下巴
+- `hand_on_own_neck` — 单手摸脖子
+- `hands_on_own_neck` — 双手摸脖子
+- `hand_on_own_shoulder` — 单手搭肩
+### 胸腹/腰胯位置
+- `hand_on_own_chest` — 单手放胸前
+- `hands_on_own_chest` — 双手放胸前
+- `hand_on_own_stomach` — 单手放腹部
+- `hands_on_own_stomach` — 双手放腹部
+- `hand_on_own_hip` — 单手叉腰
+- `hands_on_own_hips` — 双手叉腰
+### 自身手臂/口袋
+- `hand_on_own_arm` — 手搭自己手臂
+- `hands_on_own_arms` — 双手搭自己双臂
+- `hand_on_own_elbow` — 手扶自己手肘
+- `hand_on_own_wrist` — 手搭自己手腕
+- `holding_own_wrist` — 握住自己手腕
+- `hands_in_opposite_sleeves` — 双手藏进对侧袖子
+- `hand_in_pocket` — 单手插兜
+- `hands_in_pocket` — 双手同兜
+- `hands_in_pockets` — 双手插兜
+### 腿部/坐姿手位
+- `hand_on_own_thigh` — 单手放大腿
+- `hands_on_own_thighs` — 双手放双腿
+- `hand_on_own_knee` — 单手放膝盖
+- `hands_on_own_knees` — 双手放膝盖
+- `hand_on_own_leg` — 单手搭腿
+- `hands_on_own_leg` — 双手搭单腿
+- `hands_on_own_legs` — 双手搭双腿
+- `hand_on_own_ankle` — 单手扶脚踝
+- `hand_on_own_calf` — 单手扶小腿
+- `hand_on_own_opposite_thigh` — 手搭对侧大腿
+- `hand_between_own_legs` — 手放双腿之间
+- `hand_on_lap` — 单手放腿面
+- `hands_on_lap` — 双手放腿面
+- `holding_own_leg` — 抱住自己一条腿
+- `holding_own_ankle` — 握住自己脚踝
+- `holding_own_ankles` — 握住双脚踝
+- `hugging_own_leg` — 抱住自己单腿
+- `hugging_own_legs` — 抱住自己双腿
+### 支撑/接触表面
+- `arm_rest` — 手臂支靠
+- `arms_on_knees` — 双臂搭膝
+- `elbow_on_knee` — 单肘撑膝
+- `elbows_on_knees` — 双肘撑膝
+- `elbow_on_thigh` — 单肘撑大腿
+- `elbows_on_thighs` — 双肘撑大腿
+- `arm_on_knee` — 手臂搭膝
+- `arm_on_thigh` — 手臂搭大腿
+- `elbow_rest` — 手肘支靠
+- `hand_on_table` — 手放桌面
+- `arms_on_table` — 双前臂放桌面
+- `arm_on_table` — 单前臂放桌面
+- `head_on_hand` — 头靠手
+
+## 腿部姿势与移动（116 条）
+### 地面移动
+- `walking` — 行走
+- `running` — 奔跑
+- `marching` — 行进 / 齐步走
+- `hiking` — 徒步
+- `skipping` — 蹦跳前进
+- `stepping` — 迈步
+- `stomping` — 跺脚
+- `crawling` — 爬行
+- `climbing` — 攀爬
+- `rappelling` — 绳降
+- `chasing` — 追赶
+- `tripping` — 绊倒
+- `slipping` — 滑倒
+- `sliding` — 滑行
+### 跳跃/落下
+- `jumping` — 跳跃
+- `hopping` — 单脚跳 / 小跳
+- `pouncing` — 扑跃
+- `landing` — 落地
+- `dive` — 俯冲落地
+- `diving` — 跳水 / 潜入
+- `falling` — 坠落
+- `fainting` — 昏倒
+### 空中/漂浮
+- `floating` — 漂浮
+- `flying` — 飞行
+- `flapping` — 拍动
+- `launching` — 腾空 / 发射
+### 旋转/摆动/失衡
+- `rolling` — 翻滚
+- `spinning` — 旋转
+- `swinging` — 摆荡
+- `swaying` — 摇摆
+- `bouncing` — 弹跳
+- `flailing` — 乱挥挣动
+- `shaking` — 摇晃
+- `trembling` — 发抖
+- `twitching` — 抽动
+- `struggling` — 挣扎
+- `balancing` — 保持平衡
+### 水中移动
+- `swimming` — 游泳
+- `freediving` — 自由潜水
+- `wading` — 涉水
+- `surfing` — 冲浪
+- `broom_surfing` — 扫帚冲浪
+- `sky_surfing` — 空中冲浪
+- `sinking` — 下沉
+- `splashing` — 扑水 / 溅水
+### 运动型移动
+- `skating` — 滑行运动
+- `figure_skating` — 花样滑冰
+- `ice_skating` — 滑冰
+- `skiing` — 滑雪
+- `rowing` — 划船
+- `racing` — 竞速
+- `dancing` — 跳舞
+- `pole_dancing` — 钢管舞
+### 踢击/战斗步法
+- `kicking` — 踢击
+- `flying_kick` — 飞踢
+- `drop_kick` — 飞身双脚踢 / Dropkick
+- `crotch_kick` — 裆部踢击
+- `kneeing` — 膝击
+- `kicking_viewer` — 踢向观众
+- `high_kick` — 高踢
+- `fighting_stance` — 战斗架势
+### 踩踏/脚部互动
+- `stomping_viewer` — 踩向观众
+- `stepping_on_viewer` — 踩到观众
+- `stepped_on` — 被踩 / 踩踏互动
+- `standing_on_person` — 站在他人身上
+- `standing_on_another's_head` — 站在他人头上
+### 腿部整体位置
+- `legs_together` — 双腿并拢
+- `legs_apart` — 双腿分开
+- `crossed_legs` — 交叉双腿
+- `crossed_ankles` — 脚踝交叉
+- `legs_folded` — 双腿折叠
+- `leg_up` — 单腿抬起
+- `legs_up` — 双腿抬起
+- `leg_lift` — 抬腿动作
+- `outstretched_leg` — 单腿伸直
+- `outstretched_legs` — 双腿伸直
+- `standing_on_one_leg` — 单腿站立
+### 膝盖位置/屈腿
+- `knee_up` — 单膝抬起
+- `knees_up` — 双膝抬起
+- `knees_to_chest` — 屈膝靠胸
+- `knees_apart_feet_together` — 膝分脚并
+- `knees_together_feet_apart` — 膝并脚分
+### 跪姿/蹲姿/地面支撑
+- `kneeling` — 跪姿
+- `one_knee` — 单膝跪
+- `squatting` — 蹲姿
+- `all_fours` — 四肢着地
+### 坐姿/盘腿
+- `seiza` — 正坐
+- `wariza` — 女子坐 / W坐
+- `yokozuwari` — 横坐 / 侧坐
+- `indian_style` — 盘腿坐
+- `butterfly_sitting` — 蝴蝶坐
+- `hugging_own_legs` — 抱腿 / 抱膝
+### 腿部手扶/抓握
+- `holding_own_leg` — 抓住自己的腿
+- `hand_on_own_leg` — 手放在自己腿上
+- `hand_on_own_knee` — 手放在自己膝盖上
+- `hands_on_own_knees` — 双手扶膝
+- `hands_on_feet` — 双手扶脚 / 抓脚
+### 分腿/柔韧姿势
+- `spread_legs` — 大幅分腿
+- `split` — 劈叉
+- `sitting_split` — 坐姿劈叉
+- `standing_split` — 站立劈叉
+- `legs_over_head` — 双腿越过头部
+- `flexible` — 高柔韧姿势
+- `upright_straddle` — 直身分腿
+- `stretching` — 拉伸
+- `handstand` — 手倒立
+### 站姿/特殊腿姿
+- `watson_cross` — Watson交叉腿
+- `captain_morgan_pose` — 摩根船长姿势
+- `pigeon-toed` — 内八字
+### 脚部/脚踝姿态
+- `tiptoes` — 踮脚
+- `plantar_flexion` — 绷脚背
+- `dorsiflexion` — 勾脚
+- `feet_up` — 双脚抬起
+- `heels_up` — 脚跟抬起
+- `feet_up_heels_up` — 双脚后翘
+- `toe-point` — 绷脚尖
+
+## 手势（138 条）
+### 双手/组合手势
+- `air_quotes` — 空气引号
+- `circle_hands` — 圆圈手势
+- `clenched_hands` — 双手紧握
+- `cupping_hands` — 双手捧起
+- `double_finger_gun` — 双手手枪
+- `double_finger_heart` — 双手指心
+- `double_thumbs_down` — 双手倒赞
+- `double_thumbs_up` — 双手点赞
+- `double_v` — 双V手势
+- `heart_hands` — 双手爱心
+- `heart_hands_duo` — 双人爱心手
+- `star_hands` — 星形手势
+### 单指/指向
+- `index_finger_raised` — 竖食指
+- `middle_finger` — 竖中指
+- `pinky_out` — 翘小指
+- `thumbs_up` — 点赞
+- `thumbs_down` — 倒赞
+- `pointing` — 指向
+- `pointing_at_self` — 指自己
+- `pointing_at_viewer` — 指向观众
+- `pointing_down` — 向下指
+- `pointing_forward` — 向前指
+- `pointing_up` — 向上指
+### 双指/三指手势
+- `crossed_fingers` — 交叉手指
+- `finger_gun` — 手枪手势
+- `finger_heart` — 指心
+- `shaka_sign` — Shaka手势
+- `two-finger_salute` — 双指敬礼
+- `v` — V字手势
+- `gyaru_v` — 辣妹V手势
+- `inward_v` — 反向V手势
+- `v_over_eye` — V遮眼
+- `v_over_mouth` — V遮嘴
+- `hand_of_benediction` — 祝福手势
+- `money_gesture` — 搓钱手势
+- `ok_sign` — OK手势
+- `pinching_gesture` — 捏取手势
+- `w` — W手势
+### 张手/掌部手势
+- `claw_pose` — 爪子手
+- `facepalm` — 扶额
+- `open_hand` — 张开手掌
+- `reaching` — 伸手
+- `salute` — 敬礼
+- `spread_fingers` — 五指张开
+- `stop_(gesture)` — 停止手势
+- `straight-arm_salute` — 直臂礼
+- `vulcan_salute` — 瓦肯举手礼
+- `waving` — 挥手
+- `shushing` — 噤声手势
+### 握拳/弯指手势
+- `clenched_hand` — 握拳
+- `curled_fingers` — 蜷曲手指
+- `dojikko_pose` — 冒失娘手势
+- `fig_sign` — 拇指夹拳手势
+- `fist_pump` — 振臂握拳
+- `paw_pose` — 猫爪手
+- `power_fist` — 力量拳
+- `raised_fist` — 举拳
+- `beckoning` — 招手示意过来
+### 身体礼仪/其他手势
+- `bowing` — 鞠躬
+- `curtsey` — 屈膝礼
+- `shrugging` — 耸肩
+- `victory_pose` — 胜利姿势
+- `no_(gesture)` — 否定手势
+- `hat_tip` — 轻触帽檐致意
+- `stroking_own_chin` — 摸下巴
+- `carry_me` — 求抱手势
+- `fidgeting` — 手部小动作
+### 其他
+- `sword_fingers` — 剑指
+- `kuji-in` — 九字印
+- `finger_gun_to_own_head` — 手枪指自己头
+- `finger_counting` — 手指比数
+- `ok_sign_over_eye` — OK手势放在眼前
+- `middle_w` — 中指W手势
+- `finger_to_mouth` — 手指放嘴边
+- `pinky_to_mouth` — 小指放嘴边
+- `hand_to_own_mouth` — 手捂自己嘴
+- `finger_to_another's_mouth` — 手指捂他人嘴
+- `finger_in_own_mouth` — 手指伸口中
+- `finger_to_own_chin` — 手指托下巴
+- `finger_to_tongue` — 手指触舌
+- `biting_another's_finger` — 咬他人手指
+- `biting_own_finger` — 咬自己手指
+- `index_fingers_raised` — 竖起双食指
+- `fingersmile` — 手指微笑手势
+- `fingers_to_cheeks` — 手指戳脸颊
+- `horns_pose` — 恶魔角手势
+- `double_L` — 双L手势
+- `l_hand` — L手形
+- `chin_on_palm_challenge` — 托腮挑战
+- `finger_frame` — 手指取景框
+- `gyaru_V` — Gyaru V(辣妹V)
+- `inward_V` — 内向V(朝脸V)
+- `V_over_eye` — 遮眼V
+- `V_over_head` — 头顶V
+- `V_over_mouth` — 遮嘴V
+- `double_V` — 双V手势
+- `double_inward_V` — 双内向V
+- `bent_V` — 弯曲V
+- `\n/` — \n/(V手势符号)
+- `\m/` — \m/(摇滚手势符号)
+- `holding_ofuda` — 手持御札
+- `ofuda_between_fingers` — 指间夹御札
+- `double_ok_sign` — 双OK手势
+- `fist_bump` — 碰拳
+- `fist_in_hand` — 拳握手中
+- `groping_motion` — 抓探动作
+- `heart_arms` — 双臂比心
+- `high_five` — 击掌
+- `index_fingers_together` — 食指点在一起
+- `open_hands` — 张开双手
+- `own_hands_clasped` — 自己双手交握
+- `palm-fist_greeting` — 抱拳礼
+- `pinky_swear` — 拉钩
+- `rabbit_pose` — 双手兔耳
+- `shadow_puppet` — 皮影手势
+- `steepled_fingers` — 指尖相抵
+- `triangle_hands` — 三角手势
+- `tsuki_ni_kawatte_oshioki_yo` — 月棱镜威力美少女手势
+- `x_arms` — 双臂交叉
+- `x_fingers` — 叉指交叉
+- `akanbe` — 吐舌翻眼
+- `twirling_hair` — 绕发
+- `pointing_at_another` — 指向他人
+- `fox_shadow_puppet` — 狐狸手影
+- `\||/` — \||/(小指翘手)
+- `cunnilingus_gesture` — **手势
+- `fellatio_gesture` — **手势
+- `handjob_gesture` — **手势
+- `air_guitar` — 空气吉他
+- `holding_with_gesture` — 手持手势
+- `cracking_knuckles` — 扳手指关节
+- `interlocked_fingers` — 手指交叉相扣
+- `hands_clasped_in_delight` — 捧手欣喜
+- `palms_together` — 双掌合十
+- `reaching_towards_viewer` — 伸手向观众
+- `hugging_viewer` — 拥抱观众
+- `lap_pillow_invitation` — 膝枕邀请
+- `bed_invitation` — 床榻邀请
+
+## 多人互动（125 条）
+### 站位/靠近/依靠
+- `side-by-side` — 并肩
+- `back-to-back` — 背靠背
+- `face-to-face` — 面对面
+- `front-to-back` — 前后贴靠
+- `behind_another` — 站在他人身后
+- `leaning_on_person` — 靠在别人身上
+- `head_on_another's_shoulder` — 头靠肩
+- `head_on_another's_head` — 头靠头顶
+- `shoulder-to-shoulder` — 肩并肩
+- `forehead-to-forehead` — 额头贴额头
+- `nose-to-nose` — 鼻尖贴鼻尖
+- `cheek-to-cheek` — 脸颊贴脸颊
+### 牵手/手臂互动
+- `holding_hands` — 牵手
+- `interlocked_fingers` — 十指相扣
+- `handshake` — 握手
+- `high_five` — 击掌
+- `fist_bump` — 碰拳
+- `pinky_swear` — 拉钩
+- `hand_on_another's_arm` — 手放他人手臂
+- `hands_on_another's_arm` — 双手放他人单臂
+- `hands_on_another's_arms` — 双手放他人双臂
+- `hand_on_another's_shoulder` — 手搭他人肩
+- `hands_on_another's_shoulders` — 双手搭肩
+- `holding_another's_arm` — 抓/握他人手臂
+- `holding_another's_wrist` — 握住他人手腕
+- `holding_another's_hand` — 握住他人的手
+- `arm_around_shoulder` — 搂肩
+- `arm_around_neck` — 搂住脖子
+- `arm_around_another's_waist` — 单臂搂腰
+- `arms_around_another's_waist` — 双臂搂腰
+- `linking_arms` — 挽手臂
+- `offering_hand` — 伸手邀请
+- `offering_hand_to_another` — 向他人伸手
+### 拥抱/贴靠
+- `hug` — 拥抱
+- `mutual_hug` — 相互拥抱
+- `hug_from_behind` — 背后拥抱
+- `hug_from_side` — 侧面拥抱
+- `surprise_hug` — 突然拥抱
+- `forced_hug` — 强行拥抱
+- `rejected_hug` — 拒绝拥抱
+- `imminent_hug` — 即将拥抱
+- `glomp` — 飞扑拥抱
+- `cuddling` — 依偎
+- `arm_hug` — 抱住手臂
+- `hugging_another's_arm` — 抱他人手臂
+- `hugging_another's_leg` — 抱他人单腿
+### 头脸/身体触碰
+- `headpat` — 摸头
+- `guided_headpat` — 引导摸头
+- `patting` — 轻拍
+- `cheek_pinching` — 捏脸颊
+- `cheek_poking` — 戳脸颊
+- `nose_poking` — 戳鼻子
+- `hand_on_another's_head` — 手放他人头上
+- `hands_on_another's_head` — 双手放他人头上
+- `hand_on_another's_face` — 手碰他人脸
+- `hands_on_another's_face` — 双手捧脸
+- `hand_on_another's_cheek` — 手抚他人脸颊
+- `hands_on_another's_cheeks` — 双手捧脸颊
+- `hand_on_another's_chin` — 手托他人下巴
+- `hand_on_another's_neck` — 手放他人颈部
+- `hand_on_another's_chest` — 手放他人胸前
+- `hand_on_another's_back` — 手放他人背部
+- `hands_on_another's_back` — 双手放他人背部
+- `hand_on_another's_waist` — 手扶他人腰
+- `hands_on_another's_waist` — 双手扶腰
+- `hands_on_another's_hips` — 双手扶他人胯
+- `hand_on_another's_leg` — 手放他人腿上
+- `hands_on_another's_leg` — 双手放他人单腿
+- `hand_on_another's_knee` — 手放他人膝盖
+- `hand_on_another's_thigh` — 手放他人大腿
+- `hands_on_another's_thighs` — 双手放他人大腿
+- `holding_another's_legs` — 握住他人双腿
+- `grabbing_another's_thighs` — 抓住他人大腿
+### 背负/抱起/支撑
+- `carrying_person` — 抱/背着人
+- `carrying_multiple_people` — 同时搬多人
+- `princess_carry` — 公主抱
+- `piggyback` — 背人
+- `fireman's_carry` — 消防员扛法
+- `shoulder_carry` — 肩扛
+- `armpit_carry` — 腋下提抱
+- `baby_carry` — 抱婴儿
+- `child_carry` — 抱小孩
+- `hug_carry` — 拥抱式抱起
+- `sitting_on_shoulder` — 坐在肩上
+- `supporting_another's_weight` — 支撑他人体重
+- `helping_up` — 扶起
+### 坐卧/群体互动
+- `sitting_on_lap` — 坐在腿上
+- `lap_pillow` — 膝枕
+- `head_in_lap` — 头枕腿上
+- `sleeping_together` — 一起睡觉
+- `huddling` — 挤在一起
+- `group_hug` — 多人拥抱
+- `group_hugging` — 群体抱在一起
+- `forming_a_circle` — 围成一圈
+- `human_pyramid` — 叠罗汉
+- `stacked_on_top_of_each_other` — 叠在一起
+- `multiple_riders` — 多人同乘
+### 亲昵/浪漫互动
+- `kiss` — 亲吻
+- `kissing` — 接吻
+- `kiss_on_cheek` — 亲脸颊
+- `cheek_kiss` — 脸颊吻
+- `forehead_kiss` — 亲额头
+- `hand_kiss` — 吻手
+- `indirect_kiss` — 间接接吻
+- `imminent_kiss` — 即将接吻
+- `rejected_kiss` — 拒绝亲吻
+- `blowing_a_kiss` — 飞吻
+- `nuzzling` — 蹭脸 / 依偎摩擦
+- `licking_another's_cheek` — 舔脸颊
+- `licking_another's_face` — 舔脸
+- `whispering_in_ear` — 耳边低语
+### 嬉闹/对抗互动
+- `tickling` — 挠痒
+- `noogie` — 拳揉头
+- `play_fighting` — 嬉闹打斗
+- `arm_wrestling` — 掰手腕
+- `wrestling` — 摔跤
+- `pillow_fight` — 枕头大战
+- `chasing` — 追逐
+- `pushing_away` — 推开
+- `restraining` — 制止 / 控制
+- `grabbing_another` — 抓住他人
+- `pulling_another` — 拉着他人
+- `feeding_another` — 喂别人
+- `sharing_food` — 分享食物
+- `sharing_drink` — 分享饮料
+
+## 物体互动（196 条）
+### 通用持物/拿取
+- `holding` — 持物
+- `two-handed` — 双手握持
+- `between_fingers` — 夹在手指间
+- `grabbing` — 抓取
+- `carrying` — 携带
+- `carrying_over_shoulder` — 扛在肩上
+- `carrying_under_arm` — 夹在腋下
+- `reaching_for` — 伸手去拿
+- `picking_up` — 捡起
+- `putting_down` — 放下
+- `passing` — 递交
+- `offering` — 递出 / 提供
+### 书写/纸张/电子设备
+- `holding_book` — 手持书
+- `holding_magazine` — 手持杂志
+- `holding_newspaper` — 手持报纸
+- `holding_notebook` — 手持笔记本
+- `holding_notepad` — 手持便笺本
+- `holding_paper` — 手持纸
+- `holding_letter` — 手持信
+- `holding_envelope` — 手持信封
+- `holding_scroll` — 手持卷轴
+- `holding_map` — 手持地图
+- `holding_photo` — 手持照片
+- `holding_picture_frame` — 手持相框
+- `holding_drawing` — 手持画作
+- `holding_sketchbook` — 手持速写本
+- `holding_clipboard` — 手持写字板
+- `holding_card` — 手持卡片
+- `holding_ticket` — 手持票
+- `holding_id_card` — 手持证件
+- `holding_pen` — 手持笔
+- `holding_pencil` — 手持铅笔
+- `holding_marker` — 手持马克笔
+- `holding_chalk` — 手持粉笔
+- `holding_quill` — 手持羽毛笔
+- `holding_phone` — 手持手机
+- `holding_tablet_pc` — 手持平板电脑
+- `holding_laptop` — 手持笔记本电脑
+- `holding_controller` — 手持游戏手柄
+- `holding_handheld_game_console` — 手持掌机
+- `holding_camera` — 手持相机
+- `holding_binoculars` — 手持望远镜
+- `holding_flashlight` — 手持手电筒
+- `holding_microphone` — 手持麦克风
+- `holding_megaphone` — 手持扩音器
+### 饮食/餐具/容器
+- `holding_food` — 手持食物
+- `holding_drink` — 手持饮料
+- `holding_cup` — 手持杯子
+- `holding_bottle` — 手持瓶子
+- `holding_can` — 手持罐子
+- `holding_bowl` — 手持碗
+- `holding_plate` — 手持盘子
+- `holding_saucer` — 手持茶托
+- `holding_tray` — 手持托盘
+- `holding_chopsticks` — 手持筷子
+- `holding_fork` — 手持叉子
+- `holding_spoon` — 手持勺子
+- `holding_spork` — 手持叉勺
+- `holding_drinking_straw` — 手持吸管
+- `holding_ice_cream_cone` — 手持冰淇淋甜筒
+- `holding_egg` — 手持蛋
+- `holding_bento` — 手持便当
+- `holding_juice_box` — 手持果汁盒
+- `holding_milk_carton` — 手持牛奶盒
+- `holding_teapot` — 手持茶壶
+- `holding_cooking_pot` — 手持锅
+- `holding_frying_pan` — 手持平底锅
+- `holding_spatula` — 手持锅铲
+- `holding_ladle` — 手持汤勺
+- `holding_whisk` — 手持打蛋器
+- `holding_tongs` — 手持夹子
+### 日用品/衣物/装饰
+- `holding_bag` — 手持包
+- `holding_basket` — 手持篮子
+- `holding_box` — 手持盒子
+- `holding_bucket` — 手持桶
+- `holding_broom` — 手持扫帚
+- `holding_brush` — 手持刷子
+- `holding_comb` — 手持梳子
+- `holding_hair_brush` — 手持发刷
+- `holding_hair_dryer` — 手持吹风机
+- `holding_towel` — 手持毛巾
+- `holding_blanket` — 手持毯子
+- `holding_pillow` — 手持枕头
+- `holding_umbrella` — 手持伞
+- `holding_fan` — 手持扇子
+- `holding_mask` — 手持面具
+- `holding_mirror` — 手持镜子
+- `holding_key` — 手持钥匙
+- `holding_wallet` — 手持钱包
+- `holding_money` — 手持钱
+- `holding_coin` — 手持硬币
+- `holding_gift` — 手持礼物
+- `holding_balloon` — 手持气球
+- `holding_flower` — 手持花
+- `holding_bouquet` — 手持花束
+- `holding_plant` — 手持植物
+- `holding_flower_pot` — 手持花盆
+- `holding_leaf` — 手持叶子
+- `holding_feather` — 手持羽毛
+- `holding_ribbon` — 手持丝带
+- `holding_jewelry` — 手持首饰
+- `holding_unworn_clothes` — 手持未穿衣物
+- `holding_clothes_hanger` — 手持衣架
+- `holding_removed_eyewear` — 手持摘下的眼镜
+- `holding_headphones` — 手持耳机
+- `holding_earphones` — 手持入耳式耳机
+### 工具/运动/户外
+- `holding_hammer` — 手持锤子
+- `holding_screwdriver` — 手持螺丝刀
+- `holding_wrench` — 手持扳手
+- `holding_scissors` — 手持剪刀
+- `holding_needle` — 手持针
+- `holding_shovel` — 手持铲子
+- `holding_pickaxe` — 手持镐
+- `holding_scythe` — 手持长柄镰刀
+- `holding_axe` — 手持斧头
+- `holding_chainsaw` — 手持电锯
+- `holding_mop` — 手持拖把
+- `holding_duster` — 手持掸子
+- `holding_watering_can` — 手持浇水壶
+- `holding_hose` — 手持水管
+- `holding_fishing_rod` — 手持鱼竿
+- `holding_butterfly_net` — 手持捕虫网
+- `holding_rope` — 手持绳子
+- `holding_chain` — 手持链条
+- `holding_leash` — 手持牵引绳
+- `holding_reins` — 手持缰绳
+- `holding_oar` — 手持船桨
+- `holding_paddle` — 手持桨
+- `holding_racket` — 手持球拍
+- `holding_tennis_racket` — 手持网球拍
+- `holding_golf_club` — 手持高尔夫球杆
+- `holding_baseball_bat` — 手持棒球棒
+- `holding_skateboard` — 手持滑板
+- `holding_surfboard` — 手持冲浪板
+- `holding_dumbbell` — 手持哑铃
+### 武器/战斗持物
+- `holding_weapon` — 手持武器
+- `holding_sword` — 手持剑
+- `holding_knife` — 手持刀
+- `holding_bow_(weapon)` — 手持弓
+- `holding_arrow` — 手持箭
+- `holding_shield` — 手持盾牌
+- `holding_staff` — 手持法杖 / 长杖
+- `holding_wand` — 手持魔杖
+- `holding_spear` — 手持长枪
+- `holding_gun` — 手持枪械
+- `holding_rifle` — 手持步枪
+- `holding_pistol` — 手持手枪
+- `holding_water_gun` — 手持水枪
+- `holding_whip` — 手持鞭子
+- `dual_wielding` — 双持
+- `wielding` — 挥持武器
+- `brandishing` — 挥舞 / 炫示武器
+- `aiming` — 瞄准
+- `drawing_weapon` — 拔出武器
+- `sheathing` — 收刀入鞘
+- `unsheathing` — 拔刀出鞘
+### 生物/玩具/特殊物件
+- `holding_animal` — 手持动物
+- `holding_creature` — 手持生物
+- `holding_pokemon` — 手持宝可梦
+- `holding_doll` — 手持人偶
+- `holding_stuffed_toy` — 手持毛绒玩具
+- `holding_toy` — 手持玩具
+- `holding_skull` — 手持头骨
+- `holding_bone` — 手持骨头
+- `holding_heart` — 手持心形物
+- `holding_orb` — 手持球体 / 宝珠
+- `holding_gem` — 手持宝石
+- `holding_star` — 手持星形物
+- `holding_candle` — 手持蜡烛
+- `holding_lantern` — 手持灯笼
+- `holding_glowstick` — 手持荧光棒
+- `holding_flag` — 手持旗帜
+- `holding_sign` — 手持标牌
+- `holding_trophy` — 手持奖杯
+- `holding_crown` — 手持王冠
+- `holding_scepter` — 手持权杖
+- `holding_cross` — 手持十字架
+- `holding_ofuda` — 手持御札
+- `holding_poke_ball` — 手持精灵球
+### 操作/推动/投掷
+- `throwing` — 投掷
+- `catching` — 接住
+- `tossing` — 抛起
+- `pulling` — 拉
+- `pushing` — 推
+- `dragging` — 拖拽
+- `lifting` — 抬起
+- `lowering` — 放低
+- `raising` — 举起
+- `closing` — 关闭
+- `turning` — 转动
+- `pressing` — 按压
+- `poking` — 戳
+- `tapping` — 轻敲
+- `touching` — 触碰
+- `squeezing` — 挤压
+- `pinching` — 捏
+
+## 面部表情（186 条）
+### 情绪/基础表情
+- `angry` — 生气
+- `annoyed` — 烦躁
+- `blush` — 脸红
+- `blush_stickers` — 贴纸式腮红
+- `embarrassed` — 尴尬 / 害羞
+- `full-face_blush` — 满脸通红
+- `nose_blush` — 鼻尖泛红
+- `bored` — 无聊
+- `confident` — 自信
+- `confused` — 困惑
+- `crazy` — 疯狂
+- `despair` — 绝望
+- `determined` — 坚定
+- `disappointed` — 失望
+- `disdain` — 轻蔑
+- `disgust` — 嫌恶
+- `distress` — 痛苦焦虑
+- `drunk` — 醉态
+- `excited` — 兴奋
+- `exhausted` — 精疲力尽
+- `expressionless` — 无表情
+- `flustered` — 慌乱脸红
+- `frustrated` — 挫败烦闷
+- `furrowed_brow` — 皱眉
+- `guilt` — 愧疚
+- `happy` — 开心
+- `lonely` — 孤独
+- `nervous` — 紧张
+- `pensive` — 沉思
+- `sad` — 悲伤
+- `depressed` — 消沉
+- `gloom_(expression)` — 阴沉
+- `scared` — 害怕
+- `panicking` — 惊慌
+- `worried` — 担心
+- `serious` — 严肃
+- `shy` — 害羞
+- `skeptical` — 怀疑
+- `sleepy` — 困倦
+- `sulking` — 闹别扭
+- `surprised` — 惊讶
+- `thinking` — 思考
+- `unamused` — 无语
+- `shaded_face` — 阴影脸
+- `screaming` — 尖叫
+- `sobbing` — 抽泣
+- `tears` — 流泪
+- `tearing_up` — 眼含泪光
+- `nosebleed` — 鼻血
+- `sigh` — 叹气
+- `anger_vein` — 怒筋
+- `sweatdrop` — 汗滴
+- `small_sweatdrop` — 小汗滴
+- `comedic_sweatdrop` — 搞笑汗滴
+- `flying_sweatdrops` — 飞散汗滴
+- `sweat` — 出汗
+- `snot` — 鼻涕
+### 笑容/得意/特殊表情
+- `smile` — 微笑 / 笑容
+- `light_smile` — 浅笑
+- `grin` — 露齿笑
+- `evil_smile` — 邪恶微笑
+- `evil_grin` — 邪恶露齿笑
+- `crazy_smile` — 疯狂笑容
+- `forced_smile` — 强颜欢笑
+- `sad_smile` — 悲伤微笑
+- `seductive_smile` — 诱惑微笑
+- `stifled_laugh` — 憋笑
+- `laughing` — 大笑
+- `smirk` — 坏笑 / 歪嘴笑
+- `smug` — 得意脸
+- `doyagao` — 得意颜
+- `naughty_face` — 坏坏脸
+- `aroused` — 兴奋脸
+- `foodgasm` — 美食陶醉脸
+### 眼部表情/眼型
+- `closed_eyes` — 闭眼
+- `one_eye_closed` — 单眼闭合
+- `blinking` — 眨眼
+- `half-closed_eyes` — 半闭眼
+- `narrowed_eyes` — 眯眼
+- `wide-eyed` — 瞪大眼
+- `squinting` — 眯缝眼
+- `rolling_eyes` — 翻白眼
+- `averting_eyes` — 移开视线
+- `sideways_glance` — 侧眼看
+- `pleading_eyes` — 恳求眼
+- `crazy_eyes` — 疯狂眼
+- `empty_eyes` — 空洞眼
+- `sparkling_eyes` — 闪闪发光眼
+- `heart-shaped_eyes` — 爱心眼
+- `spiral-only_eyes` — 螺旋眼
+- `ringed_eyes` — 环状眼
+- `squiggle_eyes` — 波浪眼
+- `jitome` — ジト目 / 冷淡眼
+- `tareme` — 垂眼
+- `tsurime` — 吊眼
+- `no_pupils` — 无瞳孔
+- `mismatched_pupils` — 异形双瞳
+- `horizontal_pupils` — 横向瞳孔
+- `rectangular_pupils` — 矩形瞳孔
+- `slit_pupils` — 竖缝瞳孔
+- `solid_circle_pupils` — 实心圆瞳
+- `symbol-shaped_pupils` — 符号瞳孔
+### 特殊瞳孔
+- `heart-shaped_pupils` — 爱心瞳孔
+- `star-shaped_pupils` — 星形瞳孔
+- `cross-shaped_pupils` — 十字瞳孔
+- `x-shaped_pupils` — X形瞳孔
+- `diamond-shaped_pupils` — 菱形瞳孔
+- `flower-shaped_pupils` — 花形瞳孔
+- `butterfly-shaped_pupils` — 蝴蝶瞳孔
+- `fish-shaped_pupils` — 鱼形瞳孔
+- `rabbit-shaped_pupils` — 兔子瞳孔
+- `paw-shaped_pupils` — 爪印瞳孔
+- `power_symbol-shaped_pupils` — 电源符号瞳孔
+- `triangle-shaped_pupils` — 三角瞳孔
+- `crosshair_pupils` — 准星瞳孔
+- `clock_eyes` — 时钟眼
+### 眉眼/嘴部细节
+- `clenched_teeth` — 咬紧牙关
+- `open_mouth` — 张嘴
+- `closed_mouth` — 闭嘴
+- `parted_lips` — 微张嘴唇
+- `pout` — 嘟嘴
+- `puffy_cheeks` — 鼓脸颊
+- `raised_eyebrow` — 单挑眉
+- `raised_eyebrows` — 挑眉
+- `raised_inner_eyebrows` — 眉心上扬
+- `v-shaped_eyebrows` — V形眉
+- `wavy_mouth` — 波浪嘴
+- `triangle_mouth` — 三角嘴
+- `sideways_mouth` — 侧歪嘴
+- `split_mouth` — 分叉嘴
+- `dot_mouth` — 点状嘴
+- `chestnut_mouth` — 栗子嘴
+- `rectangular_mouth` — 矩形嘴
+- `stitched_mouth` — 缝合嘴
+- `glowing_mouth` — 发光嘴
+- `mouth_drool` — 嘴边口水
+- `tongue_out` — 吐舌
+- `fang` — 露虎牙
+- `teeth` — 露牙
+- `drooling` — 流口水
+- `puckered_lips` — 撅唇
+- `fang_out` — 虎牙外露
+- `upper_teeth_only` — 只露上排牙
+- `skin_fang` — 皮肤色虎牙
+- `sharp_teeth` — 尖牙齿
+### 颜文字/漫画表情
+- `;)` — 眨眼笑脸
+- `:d` — 大笑脸 :D
+- `;d` — 眨眼大笑 ;D
+- `xd` — XD笑脸
+- `d:` — D:惊恐脸
+- `:3` — 猫嘴 :3
+- `;3` — 眨眼猫嘴 ;3
+- `x3` — X3笑脸
+- `3:` — 反向猫嘴 3:
+- `0w0` — 0w0萌脸
+- `uwu` — uwu脸
+- `:p` — 吐舌 :P
+- `;p` — 眨眼吐舌 ;P
+- `:q` — 舔嘴 :q
+- `>:)` — 坏笑 >:)
+- `>:(` — 愤怒 >:(
+- `:t` — :T脸
+- `:/` — 斜嘴 :/
+- `:|` — 直线嘴 :|
+- `:c` — 难过 :c
+- `c:` — 反向 c:
+- `:<` — 委屈 :<
+- `:>` — 小得意 :>
+- `:o` — 惊讶 :o
+- `;o` — 眨眼圆嘴 ;o
+- `o3o` — o3o嘟嘴
+- `>3<` — >3<撒娇脸
+- `o_o` — O_O呆脸
+- `0_0` — 0_0震惊脸
+- `._.` — ._.无语脸
+- `^_^` — ^_^笑眼
+- `^q^` — ^q^陶醉脸
+- `>_<` — >_<挤眼
+- `>o<` — >o<大叫脸
+- `@_@` — @_@眩晕眼
+- `+_+` — +_+闪亮眼
+- `=_=` — =_=死鱼眼
+- `t_t` — T_T哭脸
+- `x_x` — X_X昏倒眼
+- `u_u` — u_u闭眼脸
+- `^^^` — 尖峰惊吓脸

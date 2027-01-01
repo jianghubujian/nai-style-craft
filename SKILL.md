@@ -173,7 +173,7 @@ description: NAI 画风串与画师串的构建、反推、排错与复刻流程
 1. 拆解参考图：按四层速查写出画法、光影、质感特征，并列出要剥离的角色/服装/场景词。
 2. **十组一次性写成完整画师串**：每组 5–8 位（推荐 6 位），权重分档——主锚 1.0–1.15 / 辅 0.85 / 骨架 0.70 / 光色 0.60 / 指纹 0.50 / 尾料 0.40；每组总权 3.5–5.5，末尾统一带 `-3::artist collaboration::`；每组是一条**独立、可直接复用的成品串**，不是同一主锚的微调。
 3. 十组共用同一套画法 / 光影 / 质感 / 内容块，**只换画师行**；同种子、同参数、同画幅，保证可比。
-4. 十组全部查名：过 nai-codex 的 n5 名册（`check-string.mjs`），带数字的名字权重闭合前留空格。
+4. 十组全部查名：过 `codex/scripts/check-string.mjs` 的 n5 名册，带数字的名字权重闭合前留空格。
 5. 实跑十张 → 出对照表：**编号 / 类型标签 / 六位画师串 / 观感像度 ★**，让用户直接挑要哪组。
 6. 用户挑中后给那组的完整串（画师行 + 画法 + 光影 + 质感 + 首段正文），并记一句话偏差（下一轮修法）。
 
@@ -251,25 +251,27 @@ masterpiece, best quality, very aesthetic, absurdres,
 - [ ] 质量块位置统一，没有遗漏或前后颠倒？
 - [ ] 对照测试保持了固定种子、参数与单一变量？
 
-## 九、配套技能（法典库，必读）
+## 九、内置法典库（`codex/`，必读）
 
-本技能给的是**方法**；底下的事实、词表与语料在配套技能 **`nai-codex`** 里——用之前先调它，不要凭印象写画师名或光影词：
+本技能给的是**方法**；底下的事实、词表与语料随技能一起装在 `codex/` 里——用之前先调它，不要凭印象写画师名或光影词：
 
-- 查画师属于哪个子风格、实测出现次数/均权：`node <nai-codex>/scripts/query.mjs style <画师名>`
-- 查某个画法家族的实测画师池：`node <nai-codex>/scripts/query.mjs stylegroup <子风格关键词>`
-- 查构图/姿势/表情/多人互动/光影 tag：`node <nai-codex>/scripts/query.mjs tag <关键词>`
-- 查所长 N5 法典完整提示词与角色栏：`node <nai-codex>/scripts/query.mjs codex <关键词>`
-- 查社区图包 4096 条完整提示词与角色栏：`node <nai-codex>/scripts/query.mjs pack <关键词>`
-- 查 1564 条实测画师串原文：`node <nai-codex>/scripts/query.mjs strings <画师名或条目 id>`
-- 查画风组词典 1659 条复合画师串：`node <nai-codex>/scripts/query.mjs groups <关键词>`
+- 查画师属于哪个子风格、实测出现次数/均权：`node codex/scripts/query.mjs style <画师名>`
+- 查某个画法家族的实测画师池：`node codex/scripts/query.mjs stylegroup <子风格关键词>`
+- 查构图/姿势/表情/多人互动/光影 tag：`node codex/scripts/query.mjs tag <关键词>`
+- 查所长 N5 法典完整提示词与角色栏：`node codex/scripts/query.mjs codex <关键词>`
+- 查社区图包 4096 条完整提示词与角色栏：`node codex/scripts/query.mjs pack <关键词>`
+- 查 1564 条实测画师串原文：`node codex/scripts/query.mjs strings <画师名或条目 id>`
+- 查画风组词典 1659 条复合画师串：`node codex/scripts/query.mjs groups <关键词>`
 
-查名体检用 `nai-codex/scripts/check-string.mjs`（14708 个 n5 名字，空格写法；`nai-artist-string` 里那份是同一个）。
+以上命令都在技能根目录下执行；`codex/scripts/` 按自身位置解析 `codex/data/`，整个文件夹搬走也不用改路径。
+
+查名体检用 `codex/scripts/check-string.mjs`（14708 个 n5 名字，空格写法）。
 
 本技能 `references/` 还有深挖文档（01–12）：16 维反推 v2、光影 8 组件 × 三层融合、社区 4096 条统计、渡鸦构图鉴、构图风格模板 64 条、解构原典、画风组 1659、Q 版表情包。需要细节时再读，日常四层速查够用。
 
-## 十、和配套技能 `nai-codex` 的分工
+## 十、方法和数据的分工
 
-- **本技能**：怎么想、怎么拆、怎么搭、怎么验（方法 + 流程 + 自查）。
-- **`nai-codex`**：所有事实、词表、语料与量测数据（画师词典 14685 / 40 子风格 / 1564 实测串 / 所长 N5 法典 433 / 社区 4096 / 渡鸦 7887 / 衡鲍手册 / 课件）。
-- 用法：先 `node <nai-codex>/scripts/query.mjs stylegroup <画法家族>` 拿候选画师 → `style <画师名>` 看归属与权重 → `check-string.mjs` 查名 → 再按本技能四层/16 维写串。
-- 没有 `nai-codex` 时，本技能仍能独立工作，但只能靠四层速查与人工经验：画师名务必核对目标模型名册，别凭印象写。
+- **本技能（画风工坊）**：怎么想、怎么拆、怎么搭、怎么验（方法 + 流程 + 自查）。
+- **`codex/`（法典库）**：所有事实、词表、语料与量测数据（画师词典 14685 / 40 子风格 / 1564 实测串 / 所长 N5 法典 433 / 社区 4096 / 渡鸦 7887 / 衡鲍手册 / 课件）。
+- 用法：先 `node codex/scripts/query.mjs stylegroup <画法家族>` 拿候选画师 → `style <画师名>` 看归属与权重 → `check-string.mjs` 查名 → 再按本技能四层/16 维写串。
+- 没有 `codex/` 时，本技能仍能独立工作，但只能靠四层速查与人工经验：画师名务必核对目标模型名册，别凭印象写。
